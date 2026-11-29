@@ -1,0 +1,1 @@
+{"id":"0001","prompt":"Design a 10x10x10 box.","sequence":"line,0,0 <curve_end> line,0,10 <curve_end> line,10,10 <curve_end> line,10,0 <curve_end> <loop_end> <face_end> <sketch_end> add,10,0,0,0,0,1,0,0,0,1,0,0,0,1,32,32,32 <extrude_end>"}
